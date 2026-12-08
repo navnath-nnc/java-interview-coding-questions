@@ -51,26 +51,11 @@ public class Video01 {
 		
 		/*****   ==========  PLAY GROUND   ==========   */
 		
-				//System.out.println("Prtoin : "+
-				empList.stream()
-				.collect(Collectors.partitioningBy(e-> !e.getGender().equals("Male")))
-				.entrySet().stream()
-				.flatMap(e-> e.getValue().stream())
-				.forEach(System.out::println);
 				
-				empList.stream()
-				.collect(Collectors.groupingBy(Employee::getDeptId,
-						Collectors.averagingDouble(Employee::getSalary)))
-				.entrySet().stream()
-				.forEach(e-> System.out.println("Avg Dep : "+e));
+				
+				
 		
-				empList.stream() 
-				.mapToDouble(Employee::getSalary)
-				.average()
-				.ifPresent(e-> {
-					System.out.println("round : "+Math.round(e));
-					
-				});
+				
 				
 				
 				
