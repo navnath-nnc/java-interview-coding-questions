@@ -1,11 +1,13 @@
 package com.java_interview;
 
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
 import java.util.stream.Collectors;
 
 public class Day01 {
 	
+	// 07th December 20226
 	
 	public static void main(String[] args) {
 		
@@ -16,8 +18,9 @@ public class Day01 {
 		empList.add(new Employee(103, "raju", 101, "inactive","Male", 6000));
 		empList.add(new Employee(104, "shiva", 102, "inactive","Female", 4000));
 		empList.add(new Employee(105, "bob", 103, "active", "Male", 3500));
-		empList.add(new Employee(106, "alice", 103, "inactive","Female", 3500));
-		empList.add(new Employee(107, "shiva", 103, "active", "Female", 3500));
+		empList.add(new Employee(106, "alice", 103, "inactive","Female", 2500));
+		empList.add(new Employee(107, "shiva", 103, "active", "Female", 5500));
+		empList.add(new Employee(107, "shiva", 103, "active", "Female", 6500));
 		
 		/**** 01 Sort List Of Employees By Salary */
 		
@@ -49,5 +52,27 @@ public class Day01 {
 		.flatMap(e-> e.getValue().stream())
 		.forEach(System.out::println);
 		
+		
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
 	}
 }

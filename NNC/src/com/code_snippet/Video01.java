@@ -45,8 +45,9 @@ public class Video01 {
 		empList.add(new Employee(103, "raju", 101, "inactive","Male", 6000));
 		empList.add(new Employee(104, "shiva", 102, "inactive","Female", 4000));
 		empList.add(new Employee(105, "bob", 103, "active", "Male", 3500));
-		empList.add(new Employee(106, "alice", 103, "inactive","Female", 3500));
-		empList.add(new Employee(107, "shiva", 103, "active", "Female", 3500));
+		empList.add(new Employee(106, "alice", 103, "inactive","Female", 2500));
+		empList.add(new Employee(107, "shiva", 103, "active", "Female", 5500));
+		empList.add(new Employee(107, "shiva", 103, "active", "Female", 6500));
 		
 		
 		/*****   ==========  PLAY GROUND   ==========   */

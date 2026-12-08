@@ -39,20 +39,7 @@ public class Short02 {
 		
 			
 			
-		
-		// 2nd Dec ==>  Interview Question (CGI) Find 2nd highest to 4th highest Salary
-		// 25-Feb-2026 - Scotia Bank preparation Find 2nd highest to 4th highest Salary
-		// 13-March-2026 - Wipro - TD Bank preparation Find 2nd highest to 4th highest Salary
-		// 25-March-2026 - JP-Morgan preparation Find 2nd highest to 4th highest Salary
-		/** 19-May-2026 - [Intact] 1st Tech Interview */
-		/** 26-March-2026 - Wipro - TD Bank - 2nd Round with client */		
-		/** 26th March Find the 3rd Highest in both int array & Integer array*/
-		/** 19th May 2026 - [intact] Find the 3rd Highest in both int array & Integer array*/
-		/** 12th August 2026 - CITI Karot Find the 3rd Highest in both int array & Integer array */
-		/** 21st August 2026 - Rogers Find the 3rd Highest in both int array & Integer array */
-		/** 02nd September 2026 - Rogers Find the 3rd Highest in both int array & Integer array */
-		/** 08th September 2026 - AutoDesk Find the 3rd Highest in both int array & Integer array */
-		/** 15th September 2026 - Altimetrik -> CITI Karot Find the 3rd Highest in both int array & Integer array */
+
 				
 				
 				 /******   ======= PLAY GROUND ======== 
