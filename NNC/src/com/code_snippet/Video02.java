@@ -43,7 +43,12 @@ public class Video02 {
 		/*****   ==========  PLAY GROUND   ==========   */
 		
 		
+			empList.stream()
+			.collect(Collectors.groupingBy(Employee::getDeptId,
+								Collectors.maxBy(Comparator.comparing(Employee::getSalary))))
+			.entrySet().stream().forEach(System.out::println);
 			
+			System.out.println();
 		
 		
 		
